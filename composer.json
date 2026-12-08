@@ -20,7 +20,7 @@
         "php": "8.5.*|8.6.*",
         "illuminate/contracts": "^13.0",
         "spatie/laravel-package-tools": "^1.19",
-        "codebar-ag/laravel-flysystem-cloudinary": "^13.0",
+        "codebar-ag/laravel-flysystem-cloudinary": "^13.0|^14.0",
         "laravel/nova": "^5.8"
     },
     "require-dev": {
