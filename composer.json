@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "php": "8.3.*|8.4.*|8.5.*",
+        "php": "8.5.*",
         "illuminate/contracts": "^13.0",
         "spatie/laravel-package-tools": "^1.19",
         "codebar-ag/laravel-flysystem-cloudinary": "^13.0",
