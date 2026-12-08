@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "php": "8.5.*",
+        "php": "8.5.*|8.6.*",
         "illuminate/contracts": "^13.0",
         "spatie/laravel-package-tools": "^1.19",
         "codebar-ag/laravel-flysystem-cloudinary": "^13.0",
@@ -27,7 +27,7 @@
         "larastan/larastan": "^3.9",
         "laravel/pint": "^1.21",
         "orchestra/testbench": "^11.0",
-        "pestphp/pest": "^4.0|^5.0",
+        "pestphp/pest": "^4.0|^5.3",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan-deprecation-rules": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",

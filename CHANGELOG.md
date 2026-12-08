@@ -2,6 +2,10 @@
 
 All notable changes to `laravel-flysystem-cloudinary-nova` will be documented in this file.
 
+## Unreleased
+
+- PHP 8.6 support (`8.5.*|8.6.*`); Pest `^4.0|^5.3` (Pest 5 is used on PHP 8.6)
+
 ## v14.0.0 - 2026-12-08
 
 - **Breaking:** PHP 8.5 and Laravel 13 are required; older versions are no longer supported.
