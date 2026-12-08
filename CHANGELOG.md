@@ -4,7 +4,7 @@ All notable changes to `laravel-flysystem-cloudinary-nova` will be documented in
 
 ## Unreleased
 
-- PHP 8.6 support (`8.5.*|8.6.*`); Pest `^4.0|^5.3` (Pest 5 is used on PHP 8.6)
+- PHP 8.6 and later are supported (`require.php` `^8.5`); Pest `^4.0|^5.3` (Pest 5 is used on PHP 8.6)
 - Allow `codebar-ag/laravel-flysystem-cloudinary` ^14 (^13.0 still allowed)
 
 ## v14.0.0 - 2026-12-08
