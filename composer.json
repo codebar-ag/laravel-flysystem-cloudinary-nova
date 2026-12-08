@@ -17,17 +17,17 @@
         }
     ],
     "require": {
-        "php": "8.3.*|8.4.*|8.5.*",
+        "php": "8.5.*",
         "illuminate/contracts": "^13.0",
         "spatie/laravel-package-tools": "^1.19",
         "codebar-ag/laravel-flysystem-cloudinary": "^13.0",
         "laravel/nova": "^5.8"
     },
     "require-dev": {
-        "laravel/pint": "^1.21",
         "larastan/larastan": "^3.9",
+        "laravel/pint": "^1.21",
         "orchestra/testbench": "^11.0",
-        "pestphp/pest": "^4.0",
+        "pestphp/pest": "^4.0|^5.0",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan-deprecation-rules": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
